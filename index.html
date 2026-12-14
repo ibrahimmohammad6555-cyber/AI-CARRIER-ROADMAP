@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextStep AI | Career Roadmap</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">✦ NextStep<span> AI</span></div>
+
+        <p class="menu-title">MENU</p>
+        <a href="#home" class="nav active">⌂ Dashboard</a>
+        <a href="#generator" class="nav">✧ Roadmap Generator</a>
+        <a href="#roadmap" class="nav">▤ My Roadmap</a>
+        <a href="#resources" class="nav">◈ Resources</a>
+
+        <div class="sidebar-bottom">
+            <div class="upgrade">
+                <div class="sparkle">✦</div>
+                <h3>Your future starts here!</h3>
+                <p>Learn skills. Build projects. Get hired.</p>
+            </div>
+            <p class="small">NEXTSTEP AI © 2026</p>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <p class="welcome">CAREER INTELLIGENCE PLATFORM</p>
+                <h2>Build your future. <span>Start today.</span></h2>
+            </div>
+            <div class="profile">👨‍💻 <span>Student</span></div>
+        </header>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">✦ AI POWERED CAREER PLANNER</span>
+                <h1>Your career.<br>
+                    Your roadmap.<br>
+                    <span>Your success.</span>
+                </h1>
+                <p>
+                    Stop guessing what to learn next.
+                    Discover your career path and get a
+                    personalized learning roadmap.
+                </p>
+                <a href="#generator" class="primary-btn">
+                    Generate My Roadmap →
+                </a>
+            </div>
+
+            <div class="hero-art">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="ai-icon">✦</div>
+                <div class="floating f1">💻 Coding</div>
+                <div class="floating f2">🚀 Career</div>
+                <div class="floating f3">🎯 Goals</div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>🎯</span>
+                <p>Career Paths</p>
+                <h2>05+</h2>
+            </div>
+            <div class="stat-card">
+                <span>📚</span>
+                <p>Learning Modules</p>
+                <h2>30+</h2>
+            </div>
+            <div class="stat-card">
+                <span>⚡</span>
+                <p>Learning Progress</p>
+                <h2 id="progressNumber">0%</h2>
+            </div>
+        </section>
+
+        <section class="generator" id="generator">
+            <div class="section-heading">
+                <div>
+                    <span class="tag">SMART CAREER ENGINE</span>
+                    <h2>Generate your roadmap</h2>
+                    <p>Tell us about your career goals.</p>
+                </div>
+                <span class="ai-badge">✦ AI ASSISTANT</span>
+            </div>
+
+            <div class="form-card">
+                <div class="input-group">
+                    <label>Your Name</label>
+                    <input type="text" id="studentName"
+                        placeholder="Enter your name">
+                </div>
+
+                <div class="input-group">
+                    <label>Select Your Career</label>
+                    <select id="career">
+                        <option value="">Choose your career</option>
+                        <option value="developer">Software Developer</option>
+                        <option value="aiml">AI / ML Engineer</option>
+                        <option value="data">Data Analyst</option>
+                        <option value="cyber">Cybersecurity Engineer</option>
+                        <option value="web">Web Developer</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Current Skill Level</label>
+                    <select id="level">
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Daily Learning Hours</label>
+                    <select id="hours">
+                        <option value="1">1 Hour</option>
+                        <option value="2" selected>2 Hours</option>
+                        <option value="3">3 Hours</option>
+                        <option value="4">4 Hours</option>
+                        <option value="5">5+ Hours</option>
+                    </select>
+                </div>
+
+                <button class="generate-btn" onclick="generateRoadmap()">
+                    ✦ Generate My AI Roadmap →
+                </button>
+            </div>
+        </section>
+
+        <section class="roadmap-section" id="roadmap">
+            <div class="section-heading">
+                <div>
+                    <span class="tag">YOUR LEARNING JOURNEY</span>
+                    <h2 id="roadmapTitle">Your roadmap will appear here</h2>
+                    <p id="roadmapSubtitle">
+                        Choose your career to discover your learning path.
+                    </p>
+                </div>
+            </div>
+
+            <div class="progress-box">
+                <div class="progress-info">
+                    <span>Overall completion</span>
+                    <strong id="progressText">0%</strong>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressBar"></div>
+                </div>
+            </div>
+
+            <div id="roadmapContent" class="roadmap-content">
+                <div class="empty-state">
+                    <div>✧</div>
+                    <h3>Your journey starts here</h3>
+                    <p>Generate a roadmap to see your career milestones.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources" id="resources">
+            <span class="tag">LEARN AND GROW</span>
+            <h2>Explore learning resources</h2>
+
+            <div class="resource-grid">
+                <a href="https://www.freecodecamp.org/"
+                   target="_blank" class="resource-card">
+                    <span>💻</span>
+                    <h3>freeCodeCamp</h3>
+                    <p>Learn programming for free.</p>
+                    <b>Explore →</b>
+                </a>
+
+                <a href="https://www.coursera.org/"
+                   target="_blank" class="resource-card">
+                    <span>🎓</span>
+                    <h3>Coursera</h3>
+                    <p>Learn from professional courses.</p>
+                    <b>Explore →</b>
+                </a>
+
+                <a href="https://www.w3schools.com/"
+                   target="_blank" class="resource-card">
+                    <span>🌐</span>
+                    <h3>W3Schools</h3>
+                    <p>Learn web development.</p>
+                    <b>Explore →</b>
+                </a>
+
+                <a href="https://www.geeksforgeeks.org/"
+                   target="_blank" class="resource-card">
+                    <span>🧠</span>
+                    <h3>GeeksforGeeks</h3>
+                    <p>Practice coding and DSA.</p>
+                    <b>Explore →</b>
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>✦ NextStep AI | Designed for Future Professionals</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
